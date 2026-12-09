@@ -1,0 +1,29 @@
+# ---- Secrets: NEVER commit ----
+.env
+.streamlit/secrets.toml
+
+# ---- Virtual environment (huge, and rebuildable from requirements.txt) ----
+venv/
+.venv/
+
+# ---- Python cache files ----
+__pycache__/
+*.pyc
+
+# ---- Generated vector database (rebuildable by running ingestion) ----
+chroma_db/
+
+# ---- Your documents (may be private or large) ----
+data/docs/*
+!data/docs/.gitkeep
+
+# ---- OS / editor clutter ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# ---- Evaluation scratch file ----
+evaluation/progress.json
+
+# ---- Evaluation scratch file ----
+evaluation/progress.json

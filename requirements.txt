@@ -1,0 +1,18 @@
+# --- Reading documents ---
+pypdf                  # extracts text (and page numbers) from PDFs
+
+# --- Embeddings: turning text into "meaning numbers" (runs locally, free) ---
+sentence-transformers
+
+# --- Vector database: stores and searches those numbers ---
+chromadb
+
+# --- LLMs: the "writer" that produces the final answer ---
+anthropic              # official Claude SDK
+ollama                 # free local alternative (optional)
+
+# --- Web interface ---
+streamlit
+
+# --- Safely loading secrets from the .env file ---
+python-dotenv
